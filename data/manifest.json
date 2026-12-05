@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-09-22T11:49:08+00:00",
+  "generated_at": "2026-12-05T23:30:12+00:00",
   "sources": {
     "ilinet": {
       "ok": true,
-      "retrieved_at": "2026-09-22T11:43:18+00:00",
-      "surveillance_through": "2026-09-05",
-      "snapshot": "raw\\ilinet\\ilinet_2026-09-22T114318Z.csv.gz",
-      "rows": 6281,
-      "message": "Loaded cached snapshot in offline mode."
+      "retrieved_at": "2026-12-05T23:30:11+00:00",
+      "surveillance_through": "2026-11-21",
+      "snapshot": "raw/ilinet/ilinet_2026-12-05T233011Z.csv.gz",
+      "rows": 5830,
+      "message": ""
     },
     "flusurv": {
       "ok": true,
-      "retrieved_at": "2026-09-22T11:43:20+00:00",
-      "surveillance_through": "2026-09-12",
-      "snapshot": "raw\\flusurv\\flusurv_2026-09-22T114320Z.csv.gz",
-      "rows": 8584,
-      "message": "Loaded cached snapshot in offline mode."
+      "retrieved_at": "2026-12-05T23:30:12+00:00",
+      "surveillance_through": "2026-11-28",
+      "snapshot": "raw/flusurv/flusurv_2026-12-05T233012Z.csv.gz",
+      "rows": 8947,
+      "message": ""
     }
   },
   "outputs": {
-    "ilinet": 6281,
-    "flusurv": 8584,
-    "ilinet_metrics": 6281,
-    "flusurv_metrics": 8584
+    "ilinet": 5830,
+    "flusurv": 8947,
+    "ilinet_metrics": 5830,
+    "flusurv_metrics": 8947
   }
 }
